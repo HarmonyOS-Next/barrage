@@ -1,0 +1,16 @@
+{
+  "color": [
+    {
+      "name": "barrage_default_bg",
+      "value": "#f2f3f4"
+    },
+    {
+      "name": "barrage_default_color",
+      "value": "#ffffff"
+    },
+    {
+      "name": "barrage_shadow_color",
+      "value": "#cc000000"
+    }
+  ]
+}

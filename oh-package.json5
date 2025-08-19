@@ -1,0 +1,17 @@
+{
+  "name": "@ohmos/barrage",
+  "version": "0.1.0",
+  "description": "To realize the critical subtitle function when watching the video.",
+  "keywords": [
+    "barrage",
+    "弹幕"
+  ],
+  "main": "Index.ets",
+  "license": "Apache-2.0",
+  "author": {
+    "email": "zhousg1007@qq.com",
+    "name": 'zhousg'
+  },
+  "repository": "https://github.com/HarmonyOS-Next",
+  "homepage": "https://github.com/HarmonyOS-Next"
+}
